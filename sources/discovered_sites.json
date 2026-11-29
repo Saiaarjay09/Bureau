@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:01:28.838268+00:00",
+  "updated_at": "2026-11-29T12:08:32.098753+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -584,6 +584,14 @@
       "type": "business",
       "found_via": "Egypt business tenders and procurement opportunities portal",
       "first_seen": "2026-10-21"
+    },
+    {
+      "name": "Egypt Tenders, Global Tenders, Latest Govt. Tenders,",
+      "domain": "egypt.tendertiger.com",
+      "region": "Egypt",
+      "type": "business",
+      "found_via": "Egypt business tenders and procurement opportunities portal",
+      "first_seen": "2026-11-29"
     },
     {
       "name": "Homepage | Egypt Business Gate",
@@ -2690,6 +2698,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Dubai Story | The record of Dubai and UAE startups, funding ...",
+      "domain": "dubaistory.ae",
+      "region": "United Arab Emirates",
+      "type": "business",
+      "found_via": "United Arab Emirates startup funding news and company directory",
+      "first_seen": "2026-11-29"
+    },
+    {
       "name": "Top Dubai Startups 2026 \u2014 Directory of 180+ UAE Companies | DXBStart",
       "domain": "dxbstart.com",
       "region": "United Arab Emirates",
@@ -3144,6 +3160,14 @@
       "type": "business",
       "found_via": "Vietnam business tenders and procurement opportunities portal",
       "first_seen": "2026-10-24"
+    },
+    {
+      "name": "Public tenders in Vietnam: platforms, thresholds and rules ...",
+      "domain": "tenderrender.com",
+      "region": "Vietnam",
+      "type": "business",
+      "found_via": "Vietnam business tenders and procurement opportunities portal",
+      "first_seen": "2026-11-29"
     },
     {
       "name": "Open Tenders in Vietnam (2026 Procurement Opportunities)",
@@ -4602,6 +4626,14 @@
       "first_seen": "2026-10-13"
     },
     {
+      "name": "Jobs in Kenya \u2014 Discover your next opportunity | CareersKenya",
+      "domain": "careerskenya.co.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-11-29"
+    },
+    {
       "name": "Top 10 Jobs & Career Boosters: Best Platforms for Finding ...",
       "domain": "citynews.co.ke",
       "region": "Kenya",
@@ -6058,6 +6090,14 @@
       "first_seen": "2026-11-28"
     },
     {
+      "name": "Saramin \u2013 South Korea | Jobboard Finder",
+      "domain": "jobboardfinder.com",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-11-29"
+    },
+    {
       "name": "Jobs - JobKoreaUSA",
       "domain": "jobkoreausa.com",
       "region": "South Korea",
@@ -6432,6 +6472,14 @@
       "type": "job",
       "found_via": "best job boards in United Arab Emirates for professionals",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "Jobs in UAE and Gulf Countries | Job Vacancies",
+      "domain": "talentmate.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-11-29"
     },
     {
       "name": "Best - definition of best by The Free Dictionary",
