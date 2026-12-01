@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:54:19.353049+00:00",
+  "updated_at": "2026-12-01T21:20:54.531434+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -730,6 +730,14 @@
       "first_seen": "2026-09-30"
     },
     {
+      "name": "Public tenders in Germany \u2014 open procurement opportunities ...",
+      "domain": "bidindex.eu",
+      "region": "Germany",
+      "type": "business",
+      "found_via": "Germany business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-01"
+    },
+    {
       "name": "BSI - Public tendersHow to find public tenders in Germany (2026)Public tenders in Germany | Polytender",
       "domain": "bsi.bund.de",
       "region": "Germany",
@@ -776,6 +784,14 @@
       "type": "business",
       "found_via": "Germany business tenders and procurement opportunities portal",
       "first_seen": "2026-11-11"
+    },
+    {
+      "name": "Startup funding in Germany, 2026 - sesamers.com",
+      "domain": "sesamers.com",
+      "region": "Germany",
+      "type": "business",
+      "found_via": "Germany startup funding news and company directory",
+      "first_seen": "2026-12-01"
     },
     {
       "name": "Germany Public Tenders | Procurement Notices Portal",
@@ -1000,6 +1016,14 @@
       "type": "business",
       "found_via": "India startup funding news and company directory",
       "first_seen": "2026-10-03"
+    },
+    {
+      "name": "Top 20 Govt Portals for Tender Discovery India 2026 - TenderDekho",
+      "domain": "tenderdekho.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-01"
     },
     {
       "name": "India Tender Search \u2014 23 Million+ Tenders, Results & GeM Bids ...",
@@ -3282,6 +3306,14 @@
       "first_seen": "2026-11-17"
     },
     {
+      "name": "Job Boards in Argentina | HiredChina",
+      "domain": "hiredchina.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "Argentina recruitment website list hiring portal",
+      "first_seen": "2026-12-01"
+    },
+    {
       "name": "Jobs in Argentina \u2014 HirePortal",
       "domain": "hireportal.us.com",
       "region": "Argentina",
@@ -4994,6 +5026,14 @@
       "first_seen": "2026-11-14"
     },
     {
+      "name": "Los 10 mejores portales de empleo en M\u00e9xico (2026)",
+      "domain": "plantillas-curriculum.com",
+      "region": "Mexico",
+      "type": "job",
+      "found_via": "Mexico recruitment website list hiring portal",
+      "first_seen": "2026-12-01"
+    },
+    {
       "name": "Talent.com: Job Search | Find Jobs Hiring Near You",
       "domain": "talent.com",
       "region": "Mexico",
@@ -5866,6 +5906,14 @@
       "first_seen": "2026-09-30"
     },
     {
+      "name": "Best Job Sites in Singapore for 2026\u20132027 - Resumes Central",
+      "domain": "resumes-central.com",
+      "region": "Singapore",
+      "type": "job",
+      "found_via": "best job boards in Singapore for professionals",
+      "first_seen": "2026-12-01"
+    },
+    {
       "name": "Complete List of The Best Job Portals in Singapore for 2026",
       "domain": "resumewriter.sg",
       "region": "Singapore",
@@ -6048,6 +6096,14 @@
       "type": "job",
       "found_via": "South Africa recruitment website list hiring portal",
       "first_seen": "2026-11-30"
+    },
+    {
+      "name": "The Best Job Websites in South Africa (2026 Verified List)",
+      "domain": "passivehub.co.za",
+      "region": "South Africa",
+      "type": "job",
+      "found_via": "best job boards in South Africa for professionals",
+      "first_seen": "2026-12-01"
     },
     {
       "name": "Jobs in South Africa | Job search | Pnet.co.za",
@@ -6544,6 +6600,14 @@
       "type": "job",
       "found_via": "best job boards in United Arab Emirates for professionals",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Best Job Portals in the UAE (2026): Ranked & Compared",
+      "domain": "recruitmyself.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "best job boards in United Arab Emirates for professionals",
+      "first_seen": "2026-12-01"
     },
     {
       "name": "13 Best Restaurants in Landrum, SC [2026 Updated]",
