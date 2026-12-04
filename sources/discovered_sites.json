@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:20:54.531434+00:00",
+  "updated_at": "2026-12-04T04:30:35.004671+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -88,6 +88,14 @@
       "type": "business",
       "found_via": "Argentina startup funding news and company directory",
       "first_seen": "2026-11-25"
+    },
+    {
+      "name": "Public tenders in Argentina, Colombia & Paraguay | NexoBID",
+      "domain": "nexobid.com",
+      "region": "Argentina",
+      "type": "business",
+      "found_via": "Argentina business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-04"
     },
     {
       "name": "Sell to State \u2014 Argentina Govt Contract Search",
@@ -906,6 +914,14 @@
       "first_seen": "2026-10-12"
     },
     {
+      "name": "India Government Tenders & Procurement Opportunities 2026 ...",
+      "domain": "globalsbid.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-04"
+    },
+    {
       "name": "Latest Startup News From The Indian Startup Ecosystem - Inc42 ...",
       "domain": "inc42.com",
       "region": "India",
@@ -928,6 +944,14 @@
       "type": "business",
       "found_via": "India startup funding news and company directory",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "Government Tenders & Procurement | GeM Registration 2026",
+      "domain": "indiantenders.in",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-04"
     },
     {
       "name": "Tenders - Invest India",
@@ -2722,6 +2746,14 @@
       "first_seen": "2026-11-15"
     },
     {
+      "name": "South Korea Government Tenders: KONEPS Guide (2026)",
+      "domain": "tenderradar.io",
+      "region": "South Korea",
+      "type": "business",
+      "found_via": "South Korea business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-04"
+    },
+    {
       "name": "Tenders in South Korea | Government & Private Procurement",
       "domain": "tendertiger.eu",
       "region": "South Korea",
@@ -3234,6 +3266,14 @@
       "first_seen": "2026-11-20"
     },
     {
+      "name": "Vietnam Government Tenders & RFPs (2026) \u2014 TenderZenith",
+      "domain": "tenderzenith.com",
+      "region": "Vietnam",
+      "type": "business",
+      "found_via": "Vietnam business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-04"
+    },
+    {
       "name": "VC firms and startup funding in Vietnam | Vietnam Knowledge",
       "domain": "vietnamkb.com",
       "region": "Vietnam",
@@ -3392,6 +3432,14 @@
       "type": "job",
       "found_via": "Argentina recruitment website list hiring portal",
       "first_seen": "2026-10-22"
+    },
+    {
+      "name": "Mejores p\u00e1ginas para buscar empleo en Argentina 2026",
+      "domain": "vacantes.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "best job boards in Argentina for professionals",
+      "first_seen": "2026-12-04"
     },
     {
       "name": "Best job boards in Australia for employers in 2026: free and ...",
@@ -3842,6 +3890,14 @@
       "first_seen": "2026-11-09"
     },
     {
+      "name": "Find Jobs In Canada | Best Canadian Jobs Board | 300+ Listings",
+      "domain": "moving2canada.com",
+      "region": "Canada",
+      "type": "job",
+      "found_via": "Canada recruitment website list hiring portal",
+      "first_seen": "2026-12-04"
+    },
+    {
       "name": "Best Job Search Websites in Canada for Newcomers (2026 Guide)",
       "domain": "newtocanadalife.com",
       "region": "Canada",
@@ -4210,6 +4266,14 @@
       "first_seen": "2026-10-04"
     },
     {
+      "name": "Best Job Boards in India (2026): 17 Compared | DevsUnite",
+      "domain": "devsunite.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "best job boards in India for professionals",
+      "first_seen": "2026-12-04"
+    },
+    {
       "name": "Top 10 Job Portals in India (2026): Best Sites for Freshers ...",
       "domain": "esi.in",
       "region": "India",
@@ -4272,6 +4336,14 @@
       "type": "job",
       "found_via": "India recruitment website list hiring portal",
       "first_seen": "2026-11-11"
+    },
+    {
+      "name": "Best Job Portals in India 2026: Naukri vs LinkedIn vs Indeed ...",
+      "domain": "jobrise.io",
+      "region": "India",
+      "type": "job",
+      "found_via": "best job boards in India for professionals",
+      "first_seen": "2026-12-04"
     },
     {
       "name": "Top Job Portals in India: 10 Websites for Job Search & Hiring",
@@ -5024,6 +5096,14 @@
       "type": "job",
       "found_via": "best job boards in Mexico for professionals",
       "first_seen": "2026-11-14"
+    },
+    {
+      "name": "Top 15 recruitment companies in Mexico - Outsource Accelerator10 Best Recruitment Agencies in Mexico for 2026Job Boards ",
+      "domain": "outsourceaccelerator.com",
+      "region": "Mexico",
+      "type": "job",
+      "found_via": "Mexico recruitment website list hiring portal",
+      "first_seen": "2026-12-04"
     },
     {
       "name": "Los 10 mejores portales de empleo en M\u00e9xico (2026)",
