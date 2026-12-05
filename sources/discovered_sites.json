@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:30:35.004671+00:00",
+  "updated_at": "2026-12-05T12:08:57.271503+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -192,6 +192,14 @@
       "type": "business",
       "found_via": "Australia startup funding news and company directory",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "FindTenders | Australian Tenders & Procurement Opportunities",
+      "domain": "findtenders.com.au",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-05"
     },
     {
       "name": "GovMarket | The intelligence platform for government procurement",
@@ -2976,6 +2984,14 @@
       "type": "business",
       "found_via": "United Kingdom business tenders and procurement opportunities portal",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "UK Tenders, Buyers & Business Intelligence | B2BTenders.uk\u00ae",
+      "domain": "b2btenders.uk",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-05"
     },
     {
       "name": "UK Startup Funding Data 2026: Every Round, Updated Daily",
@@ -6768,6 +6784,14 @@
       "type": "job",
       "found_via": "United Arab Emirates recruitment website list hiring portal",
       "first_seen": "2026-10-12"
+    },
+    {
+      "name": "UAE Jobs Portal | Find Jobs in Dubai, Abu Dhabi & Across the UAE",
+      "domain": "uaejobsportal.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-05"
     },
     {
       "name": "UAE Recruitment and Jobs \u2013 UAE Largest Free Job Portal and ...",
