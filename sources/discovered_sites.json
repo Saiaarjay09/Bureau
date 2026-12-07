@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:08:57.271503+00:00",
+  "updated_at": "2026-12-07T13:45:16.848452+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -880,6 +880,14 @@
       "type": "business",
       "found_via": "India startup funding news and company directory",
       "first_seen": "2026-10-04"
+    },
+    {
+      "name": "E-PROCUREMENT PORTAL - ISRO",
+      "domain": "eproc.isro.gov.in",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-07"
     },
     {
       "name": "eProcurement System Government of India",
@@ -3226,6 +3234,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Vietnam Startup Directory \u2014 E-commerce, Fintech, Mobility and ...",
+      "domain": "ecomeye.com",
+      "region": "Vietnam",
+      "type": "business",
+      "found_via": "Vietnam startup funding news and company directory",
+      "first_seen": "2026-12-07"
+    },
+    {
       "name": "Vietnam's Startup Scene Booms: 5,500 Firms and $3.2B in Funding",
       "domain": "entrepreneurloop.com",
       "region": "Vietnam",
@@ -3616,6 +3632,14 @@
       "type": "job",
       "found_via": "Australia recruitment website list hiring portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "Australian Recruitment Agency Directory (2026) \u2014 Headstart ...",
+      "domain": "theheadstartmentoring.com",
+      "region": "Australia",
+      "type": "job",
+      "found_via": "Australia recruitment website list hiring portal",
+      "first_seen": "2026-12-07"
     },
     {
       "name": "10 Best Job Sites in Australia: A Recruiter's Guide",
@@ -4866,12 +4890,28 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Where to Post a Job in Kenya: Job Boards and Prices Compared ...",
+      "domain": "jobinkenya.co.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "best job boards in Kenya for professionals",
+      "first_seen": "2026-12-07"
+    },
+    {
       "name": "Jobs in Kenya: Employer-Posted Vacancies | jobooro",
       "domain": "jobooro.com",
       "region": "Kenya",
       "type": "job",
       "found_via": "Kenya recruitment website list hiring portal",
       "first_seen": "2026-11-25"
+    },
+    {
+      "name": "Companies Hiring in Kenya (268 Employers, December 2026) | Cazini",
+      "domain": "jobs.cazini.co.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-07"
     },
     {
       "name": "Jobs by Workable",
