@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:45:16.848452+00:00",
+  "updated_at": "2026-12-08T14:39:28.372741+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -200,6 +200,14 @@
       "type": "business",
       "found_via": "Australia business tenders and procurement opportunities portal",
       "first_seen": "2026-12-05"
+    },
+    {
+      "name": "Australian government tenders and procurement | Funding Grove",
+      "domain": "fundinggrove.com.au",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-08"
     },
     {
       "name": "GovMarket | The intelligence platform for government procurement",
@@ -1050,6 +1058,14 @@
       "first_seen": "2026-10-27"
     },
     {
+      "name": "Indian Startups Funding and Investors Data for 2026 (Updated ...",
+      "domain": "startuptalky.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2026-12-08"
+    },
+    {
       "name": "India Startup Funding Tracker - Tech Innovators",
       "domain": "techinnovators.in",
       "region": "India",
@@ -1530,6 +1546,14 @@
       "first_seen": "2026-09-30"
     },
     {
+      "name": "KenGen Procurement Portal",
+      "domain": "tenders.kengen.co.ke",
+      "region": "Kenya",
+      "type": "business",
+      "found_via": "Kenya business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-08"
+    },
+    {
       "name": "Tenders Kenya \u2022 Tenders in Kenya for NGOs, Government ...",
       "domain": "tenderskenya.co.ke",
       "region": "Kenya",
@@ -1880,6 +1904,14 @@
       "type": "business",
       "found_via": "Nigeria startup funding news and company directory",
       "first_seen": "2026-10-23"
+    },
+    {
+      "name": "Procurement & Tenders Portal \u00b7 BPP Compliant Bidding ...",
+      "domain": "ssdc.gov.ng",
+      "region": "Nigeria",
+      "type": "business",
+      "found_via": "Nigeria business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-08"
     },
     {
       "name": "90 Nigeria Startups (2026) \u2013 Tech Companies Database",
@@ -2672,6 +2704,14 @@
       "type": "business",
       "found_via": "South Africa business tenders and procurement opportunities portal",
       "first_seen": "2026-09-29"
+    },
+    {
+      "name": "BIGGEST Tender & Procurement Database in South Africa ...",
+      "domain": "tendersearch.co.za",
+      "region": "South Africa",
+      "type": "business",
+      "found_via": "South Africa business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-08"
     },
     {
       "name": "South African Government Tenders - TendersPortal",
@@ -5776,6 +5816,14 @@
       "type": "job",
       "found_via": "best job boards in Saudi Arabia for professionals",
       "first_seen": "2026-10-04"
+    },
+    {
+      "name": "Saudi Job Websites: Best Sites for Job Seekers 2026",
+      "domain": "gulfcareergroup.com",
+      "region": "Saudi Arabia",
+      "type": "job",
+      "found_via": "best job boards in Saudi Arabia for professionals",
+      "first_seen": "2026-12-08"
     },
     {
       "name": "Jobs in Saudi Arabia (October-2026) - Free Job Posting Site ...",
