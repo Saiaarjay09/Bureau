@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:39:28.372741+00:00",
+  "updated_at": "2026-12-09T16:58:12.179407+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -240,6 +240,14 @@
       "type": "business",
       "found_via": "Australia business tenders and procurement opportunities portal",
       "first_seen": "2026-11-05"
+    },
+    {
+      "name": "Startups in Australia: funding rounds 2026 \u00b7 Just Raised",
+      "domain": "justraised.io",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "Procurement Australia: Smarter procurement. Better value.",
@@ -744,6 +752,14 @@
       "type": "business",
       "found_via": "Egypt business tenders and procurement opportunities portal",
       "first_seen": "2026-10-13"
+    },
+    {
+      "name": "Egypt Government Tenders & Procurement Opportunities 2026",
+      "domain": "theworldtenders.com",
+      "region": "Egypt",
+      "type": "business",
+      "found_via": "Egypt business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "Solicitations and Opportunities | UN Procurement",
@@ -1978,6 +1994,14 @@
       "first_seen": "2026-10-04"
     },
     {
+      "name": "Startups & investors in Qatar \u2014 20 startups, 35 investors, 10 ...",
+      "domain": "founderspanorama.com",
+      "region": "Qatar",
+      "type": "business",
+      "found_via": "Qatar startup funding news and company directory",
+      "first_seen": "2026-12-09"
+    },
+    {
       "name": "Startup Qatar Investment Program reveals first successful ...",
       "domain": "invest.qa",
       "region": "Qatar",
@@ -2392,6 +2416,14 @@
       "type": "business",
       "found_via": "Singapore startup funding news and company directory",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "Singapore Tenders, RFQs, Gigs & Business Opportunities | Eorenda",
+      "domain": "eorenda.com",
+      "region": "Singapore",
+      "type": "business",
+      "found_via": "Singapore business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "Directory of Singapore Fintech Companies - Fintech Startups ...",
@@ -3138,6 +3170,14 @@
       "first_seen": "2026-11-04"
     },
     {
+      "name": "ProcuraAxis \u2014 UK procurement intelligence",
+      "domain": "procurement.co.uk",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-09"
+    },
+    {
       "name": "UK Public Sector Tenders by Region | Open Contracts | rTenders",
       "domain": "rtenders.com",
       "region": "United Kingdom",
@@ -3322,6 +3362,14 @@
       "first_seen": "2026-11-29"
     },
     {
+      "name": "Government tenders in Vietnam \u2014 tenders.watch",
+      "domain": "tenders.watch",
+      "region": "Vietnam",
+      "type": "business",
+      "found_via": "Vietnam business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-09"
+    },
+    {
       "name": "Open Tenders in Vietnam (2026 Procurement Opportunities)",
       "domain": "tendersaccesshub.com",
       "region": "Vietnam",
@@ -3490,6 +3538,14 @@
       "first_seen": "2026-09-29"
     },
     {
+      "name": "Top Recruitment Agencies in Argentina | RecruitsAgent",
+      "domain": "recruitsagent.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "Argentina recruitment website list hiring portal",
+      "first_seen": "2026-12-09"
+    },
+    {
       "name": "Argentina Recruitment Agency | Executive Search - Headhunter ...",
       "domain": "remotepeople.com",
       "region": "Argentina",
@@ -3632,6 +3688,14 @@
       "type": "job",
       "found_via": "Australia recruitment website list hiring portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "JobDroid | #1 Job Portal Australia | Search Jobs & Hire ...",
+      "domain": "jobdroid.com.au",
+      "region": "Australia",
+      "type": "job",
+      "found_via": "Australia recruitment website list hiring portal",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "Top Job Boards in Australia 2026 | Best websites for ...",
@@ -4098,12 +4162,28 @@
       "first_seen": "2026-09-30"
     },
     {
+      "name": "Recruitment Agency in Egypt | Executive Search & AI Hiring ...",
+      "domain": "pillars.info",
+      "region": "Egypt",
+      "type": "job",
+      "found_via": "Egypt recruitment website list hiring portal",
+      "first_seen": "2026-12-09"
+    },
+    {
       "name": "middle east job sites | the best 100 sites",
       "domain": "tanqeeb.com",
       "region": "Egypt",
       "type": "job",
       "found_via": "best job boards in Egypt for professionals",
       "first_seen": "2026-10-02"
+    },
+    {
+      "name": "Jobs in Egypt | Apply Now | Tawzef for Recruitment",
+      "domain": "tawzef.com",
+      "region": "Egypt",
+      "type": "job",
+      "found_via": "Egypt recruitment website list hiring portal",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "Tawziif - Egypt's Job Platform | Find Your Perfect Job",
@@ -4168,6 +4248,14 @@
       "type": "job",
       "found_via": "Germany recruitment website list hiring portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Finding a Job in Germany: Portals, Recognition, First Steps",
+      "domain": "how-to-germany.com",
+      "region": "Germany",
+      "type": "job",
+      "found_via": "Germany recruitment website list hiring portal",
+      "first_seen": "2026-12-09"
     },
     {
       "name": "List of recruitment agencies and companies hiring expats in ...",
