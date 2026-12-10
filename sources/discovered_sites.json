@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:58:12.179407+00:00",
+  "updated_at": "2026-12-10T18:27:37.581614+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -1272,6 +1272,14 @@
       "type": "business",
       "found_via": "Indonesia business tenders and procurement opportunities portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "Athena Health",
+      "domain": "athenanet.athenahealth.com",
+      "region": "Japan",
+      "type": "business",
+      "found_via": "Japan startup funding news and company directory",
+      "first_seen": "2026-12-10"
     },
     {
       "name": "Procurement information\uff5cDigital Agency",
@@ -4202,6 +4210,14 @@
       "first_seen": "2026-11-06"
     },
     {
+      "name": "Ancient Egypt: The Land of the Gods of Balance and Harmony",
+      "domain": "worldhistory.org",
+      "region": "Egypt",
+      "type": "job",
+      "found_via": "Egypt recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
+    },
+    {
       "name": "Job sites in Germany: The best portals in 2026 - Connexion-Emploi",
       "domain": "academie.connexion-emploi.com",
       "region": "Germany",
@@ -4626,6 +4642,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "India - Worldometer",
+      "domain": "worldometers.info",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
+    },
+    {
       "name": "14 Job Portal Indonesia, Resmi, Terbaik, dan Terpercaya",
       "domain": "dealls.com",
       "region": "Indonesia",
@@ -4984,6 +5008,14 @@
       "type": "job",
       "found_via": "best job boards in Kenya for professionals",
       "first_seen": "2026-10-22"
+    },
+    {
+      "name": "26 Interesting Facts About Kenya - The Facts Institute",
+      "domain": "factsinstitute.com",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
     },
     {
       "name": "GoKazini: Jobs in Kenya - Verified Vacancies Updated Daily",
@@ -6562,6 +6594,14 @@
       "first_seen": "2026-10-01"
     },
     {
+      "name": "South Bar & Kitchen Restaurant - Pompano Beach, FL | OpenTable",
+      "domain": "opentable.com",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
+    },
+    {
       "name": "Best Job Sites in Korea for Foreign Residents (2026): Honest ...",
       "domain": "seoulstart.com",
       "region": "South Korea",
@@ -6592,6 +6632,14 @@
       "type": "job",
       "found_via": "South Korea recruitment website list hiring portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "South Bar & Kitchen | Southern Restaurant in Pompano Beach, FL",
+      "domain": "southpmp.com",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
     },
     {
       "name": "Southwest Airlines | Airline Tickets and Low Fares",
@@ -7256,6 +7304,14 @@
       "type": "job",
       "found_via": "Vietnam recruitment website list hiring portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "100 things to know before traveling to Vietnam",
+      "domain": "vietnamtourism.com",
+      "region": "Vietnam",
+      "type": "job",
+      "found_via": "Vietnam recruitment website list hiring portal",
+      "first_seen": "2026-12-10"
     },
     {
       "name": "VietnamWorks - Recruitment, employment, salary lookup ...",
