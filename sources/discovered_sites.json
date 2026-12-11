@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:27:37.581614+00:00",
+  "updated_at": "2026-12-11T19:46:37.969951+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -2642,6 +2642,14 @@
       "first_seen": "2026-11-17"
     },
     {
+      "name": "South Branch - Livingston Parish Library",
+      "domain": "mylpl.info",
+      "region": "South Africa",
+      "type": "business",
+      "found_via": "South Africa business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-11"
+    },
+    {
       "name": "National Strategic Opportunity Platform | South Africa",
       "domain": "opportunitiessa.org",
       "region": "South Africa",
@@ -4650,6 +4658,14 @@
       "first_seen": "2026-12-10"
     },
     {
+      "name": "MOLINA - All Indonesia",
+      "domain": "allindonesia.imigrasi.go.id",
+      "region": "Indonesia",
+      "type": "job",
+      "found_via": "Indonesia recruitment website list hiring portal",
+      "first_seen": "2026-12-11"
+    },
+    {
       "name": "14 Job Portal Indonesia, Resmi, Terbaik, dan Terpercaya",
       "domain": "dealls.com",
       "region": "Indonesia",
@@ -5368,6 +5384,22 @@
       "type": "job",
       "found_via": "Mexico recruitment website list hiring portal",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "Christmas in Mexico - WhyChristmas.com",
+      "domain": "whychristmas.com",
+      "region": "Mexico",
+      "type": "job",
+      "found_via": "Mexico recruitment website list hiring portal",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "name": "Nigeria | Today's latest from Al Jazeera",
+      "domain": "aljazeera.com",
+      "region": "Nigeria",
+      "type": "job",
+      "found_via": "Nigeria recruitment website list hiring portal",
+      "first_seen": "2026-12-11"
     },
     {
       "name": "Best Job Sites in Nigeria (Verified List) - Awajis.Com",
@@ -6514,6 +6546,14 @@
       "first_seen": "2026-09-29"
     },
     {
+      "name": "SOUTH | English meaning - Cambridge Dictionary",
+      "domain": "dictionary.cambridge.org",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-12-11"
+    },
+    {
       "name": "Korean Job Board - Dave's ESL Cafe",
       "domain": "eslcafe.com",
       "region": "South Korea",
@@ -6632,6 +6672,14 @@
       "type": "job",
       "found_via": "South Korea recruitment website list hiring portal",
       "first_seen": "2026-11-01"
+    },
+    {
+      "name": "South Fork Junior High School | 23312 Walker South Road, Denham...",
+      "domain": "southforkjuniorhigh.org",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-12-11"
     },
     {
       "name": "South Bar & Kitchen | Southern Restaurant in Pompano Beach, FL",
