@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:46:37.969951+00:00",
+  "updated_at": "2026-12-13T18:00:20.058018+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -560,6 +560,14 @@
       "type": "business",
       "found_via": "Canada startup funding news and company directory",
       "first_seen": "2026-11-09"
+    },
+    {
+      "name": "Startup funding in Canada: latest rounds (December 2026 ...",
+      "domain": "signedandwired.com",
+      "region": "Canada",
+      "type": "business",
+      "found_via": "Canada startup funding news and company directory",
+      "first_seen": "2026-12-13"
     },
     {
       "name": "Canada Tech News - Tech Funding News",
@@ -1288,6 +1296,14 @@
       "type": "business",
       "found_via": "Japan business tenders and procurement opportunities portal",
       "first_seen": "2026-10-04"
+    },
+    {
+      "name": "57 Recently Funded Startups in Japan (December 2026)",
+      "domain": "getleadwave.io",
+      "region": "Japan",
+      "type": "business",
+      "found_via": "Japan startup funding news and company directory",
+      "first_seen": "2026-12-13"
     },
     {
       "name": "Government Procurement Information Website",
@@ -2322,6 +2338,14 @@
       "first_seen": "2026-11-27"
     },
     {
+      "name": "Saudi startup directory - Saudi Founders",
+      "domain": "saudifounders.co",
+      "region": "Saudi Arabia",
+      "type": "business",
+      "found_via": "Saudi Arabia startup funding news and company directory",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "Saudi Arabia - Startup Muslim \u2014 Founder Stories, Funding ...",
       "domain": "startupmuslim.com",
       "region": "Saudi Arabia",
@@ -2850,6 +2874,14 @@
       "first_seen": "2026-11-15"
     },
     {
+      "name": "South Korean Startups and Funding News \u2014 Startupmemo",
+      "domain": "startupmemo.com",
+      "region": "South Korea",
+      "type": "business",
+      "found_via": "South Korea startup funding news and company directory",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "South Korea Government Tenders: KONEPS Guide (2026)",
       "domain": "tenderradar.io",
       "region": "South Korea",
@@ -3242,6 +3274,14 @@
       "first_seen": "2026-10-13"
     },
     {
+      "name": "UK public tenders and contracts | Tender Lookup",
+      "domain": "tenderlookup.com",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "Tender Opportunities in the United Kingdom",
       "domain": "tenderpipe.com",
       "region": "United Kingdom",
@@ -3576,6 +3616,14 @@
       "type": "job",
       "found_via": "Argentina recruitment website list hiring portal",
       "first_seen": "2026-10-22"
+    },
+    {
+      "name": "The Best HR Recruiting Companies in Argentina - Dec 2026 ...Jobs ArgentinaTop 10 Recruitment Agencies in Argentina in 20",
+      "domain": "themanifest.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "Argentina recruitment website list hiring portal",
+      "first_seen": "2026-12-13"
     },
     {
       "name": "Mejores p\u00e1ginas para buscar empleo en Argentina 2026",
@@ -5226,6 +5274,14 @@
       "first_seen": "2026-11-25"
     },
     {
+      "name": "Jobs in Kenya | 1000+ Active Jobs Today | Recruitment Company ...",
+      "domain": "summitrecruitment-search.com",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "Talenzo | Find Jobs in Kenya \u2014 Free to Apply, Free to Post",
       "domain": "talenzo.co.ke",
       "region": "Kenya",
@@ -6410,6 +6466,14 @@
       "first_seen": "2026-10-02"
     },
     {
+      "name": "Jobs and Vacancies Open Now in South Africa (2026)",
+      "domain": "gocareers.co.za",
+      "region": "South Africa",
+      "type": "job",
+      "found_via": "South Africa recruitment website list hiring portal",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "South African Recruitment & Job Portal Directory | iEvo",
       "domain": "ievo.co.za",
       "region": "South Africa",
@@ -6970,6 +7034,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Recruitments UAE | Direct UAE Job Portal - Find Jobs & Hire ...",
+      "domain": "recruitmentsuae.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-13"
+    },
+    {
       "name": "Best Job Portals in the UAE (2026): Ranked & Compared",
       "domain": "recruitmyself.com",
       "region": "United Arab Emirates",
@@ -7304,6 +7376,14 @@
       "type": "job",
       "found_via": "Vietnam recruitment website list hiring portal",
       "first_seen": "2026-11-11"
+    },
+    {
+      "name": "Latest jobs in Vietnam - Robert Walters",
+      "domain": "robertwalters.com.vn",
+      "region": "Vietnam",
+      "type": "job",
+      "found_via": "Vietnam recruitment website list hiring portal",
+      "first_seen": "2026-12-13"
     },
     {
       "name": "Vietnam Recruitment Platforms 2024: HR Expert's - sailglobal",
