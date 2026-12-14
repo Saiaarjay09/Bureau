@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:00:20.058018+00:00",
+  "updated_at": "2026-12-14T19:32:07.225646+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -2762,6 +2762,14 @@
       "first_seen": "2026-10-04"
     },
     {
+      "name": "Government Tenders South Africa | Tender Alerts & Tender ...",
+      "domain": "tenderfinder.co.za",
+      "region": "South Africa",
+      "type": "business",
+      "found_via": "South Africa business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-14"
+    },
+    {
       "name": "Tender Hub : South Africa's Largest All-In-One Tender ...",
       "domain": "tenderhub.co.za",
       "region": "South Africa",
@@ -3304,6 +3312,14 @@
       "type": "business",
       "found_via": "United Kingdom business tenders and procurement opportunities portal",
       "first_seen": "2026-11-24"
+    },
+    {
+      "name": "UK startup funding: latest rounds and VC figures (December 2026)",
+      "domain": "uktech.news",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom startup funding news and company directory",
+      "first_seen": "2026-12-14"
     },
     {
       "name": "UK Tender \u2013 Government Tenders e Tendering Portal",
@@ -3994,6 +4010,14 @@
       "first_seen": "2026-10-12"
     },
     {
+      "name": "Canada Job Bank | Search 40,000+ Verified Jobs in Canada",
+      "domain": "canadajobbank.org",
+      "region": "Canada",
+      "type": "job",
+      "found_via": "Canada recruitment website list hiring portal",
+      "first_seen": "2026-12-14"
+    },
+    {
       "name": "Canadian Job Portal",
       "domain": "canadianjobportal.com",
       "region": "Canada",
@@ -4400,6 +4424,14 @@
       "type": "job",
       "found_via": "Germany recruitment website list hiring portal",
       "first_seen": "2026-09-29"
+    },
+    {
+      "name": "Top 15 Job Sites in Germany: Experts Updated List for 2026",
+      "domain": "terratern.com",
+      "region": "Germany",
+      "type": "job",
+      "found_via": "best job boards in Germany for professionals",
+      "first_seen": "2026-12-14"
     },
     {
       "name": "Find a job in Germany | The Stepstone Group",
@@ -5962,6 +5994,14 @@
       "first_seen": "2026-11-13"
     },
     {
+      "name": "How to Find Job in Qatar: 2026 Hiring Guide - qic.online",
+      "domain": "qic.online",
+      "region": "Qatar",
+      "type": "job",
+      "found_via": "Qatar recruitment website list hiring portal",
+      "first_seen": "2026-12-14"
+    },
+    {
       "name": "Best Websites for Jobs in Qatar - Top Job Portals & Platforms 2026",
       "domain": "seekqatar.com",
       "region": "Qatar",
@@ -6626,6 +6666,14 @@
       "first_seen": "2026-10-01"
     },
     {
+      "name": "Jobs in Korea for Foreigners | ilhajob.com",
+      "domain": "ilhajob.com",
+      "region": "South Korea",
+      "type": "job",
+      "found_via": "South Korea recruitment website list hiring portal",
+      "first_seen": "2026-12-14"
+    },
+    {
       "name": "Jobs and Recruitment/Hiring in Korea | JAC Recruitment Korea",
       "domain": "jac-recruitment.kr",
       "region": "South Korea",
@@ -7008,6 +7056,14 @@
       "type": "job",
       "found_via": "best job boards in United Arab Emirates for professionals",
       "first_seen": "2026-09-24"
+    },
+    {
+      "name": "Jobs in UAE, Vacancies (Dec 2026) - Naukrigulf",
+      "domain": "naukrigulf.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-14"
     },
     {
       "name": "Welcome to United Newsroom | United Airlines",
