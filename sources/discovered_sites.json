@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:32:07.225646+00:00",
+  "updated_at": "2026-12-15T23:20:38.007014+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -1386,6 +1386,14 @@
       "first_seen": "2026-11-09"
     },
     {
+      "name": "Public Notice of WTO government procurement",
+      "domain": "mod.go.jp",
+      "region": "Japan",
+      "type": "business",
+      "found_via": "Japan business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-15"
+    },
+    {
       "name": "\u8abf\u9054\u30dd\u30fc\u30bf\u30eb - p-portal.go.jp",
       "domain": "p-portal.go.jp",
       "region": "Japan",
@@ -2448,6 +2456,14 @@
       "type": "business",
       "found_via": "Singapore startup funding news and company directory",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "GeBIZ | Singapore Government Developer Portal",
+      "domain": "developer.tech.gov.sg",
+      "region": "Singapore",
+      "type": "business",
+      "found_via": "Singapore business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-15"
     },
     {
       "name": "Singapore Tenders, RFQs, Gigs & Business Opportunities | Eorenda",
@@ -3986,6 +4002,14 @@
       "first_seen": "2026-11-05"
     },
     {
+      "name": "Job Search Canada | Indeed",
+      "domain": "ca.indeed.com",
+      "region": "Canada",
+      "type": "job",
+      "found_via": "Canada recruitment website list hiring portal",
+      "first_seen": "2026-12-15"
+    },
+    {
       "name": "Jobs - Canada.ca",
       "domain": "canada.ca",
       "region": "Canada",
@@ -4512,6 +4536,14 @@
       "type": "job",
       "found_via": "best job boards in India for professionals",
       "first_seen": "2026-10-02"
+    },
+    {
+      "name": "Best Job Portals in India: Top 12 Job Sites (2026) - CareerCtrl",
+      "domain": "careerctrl.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "best job boards in India for professionals",
+      "first_seen": "2026-12-15"
     },
     {
       "name": "Best Portals to Find Jobs in India: Complete 2026 Guide for ...",
@@ -5288,6 +5320,14 @@
       "type": "job",
       "found_via": "Kenya recruitment website list hiring portal",
       "first_seen": "2026-11-05"
+    },
+    {
+      "name": "Jobs - Public Service Commission",
+      "domain": "publicservice.go.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-15"
     },
     {
       "name": "Kenya Defence Forces Recruitment 2026",
@@ -6120,6 +6160,14 @@
       "type": "job",
       "found_via": "Saudi Arabia recruitment website list hiring portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "The 10 Best Platforms to Find a Job in Saudi Arabia in 2026",
+      "domain": "opus.sa",
+      "region": "Saudi Arabia",
+      "type": "job",
+      "found_via": "best job boards in Saudi Arabia for professionals",
+      "first_seen": "2026-12-15"
     },
     {
       "name": "Best Job Sites in Saudi Arabia to Find Top Opportunities",
@@ -7224,6 +7272,14 @@
       "type": "job",
       "found_via": "United Arab Emirates recruitment website list hiring portal",
       "first_seen": "2026-11-06"
+    },
+    {
+      "name": "Who is hiring in United Arab Emirates - Browse +1,998 active ...",
+      "domain": "whoishiring.ae",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-15"
     },
     {
       "name": "The Best 10 Restaurants near Landrum, SC 29356 - Yelp",
