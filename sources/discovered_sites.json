@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:20:38.007014+00:00",
+  "updated_at": "2026-12-16T14:35:31.219529+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -504,6 +504,14 @@
       "type": "business",
       "found_via": "Canada startup funding news and company directory",
       "first_seen": "2026-11-06"
+    },
+    {
+      "name": "Canadian Government Contracts \u2014 Live Tenders & Procurement ...",
+      "domain": "canadasupports.ca",
+      "region": "Canada",
+      "type": "business",
+      "found_via": "Canada business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-16"
     },
     {
       "name": "Canadian Tender Portals: Where Contracts Are Posted (2026)",
@@ -2248,6 +2256,14 @@
       "type": "business",
       "found_via": "Saudi Arabia startup funding news and company directory",
       "first_seen": "2026-10-16"
+    },
+    {
+      "name": "Startup Grants in Saudi Arabia 2026 | Incubateer",
+      "domain": "incubateer.com",
+      "region": "Saudi Arabia",
+      "type": "business",
+      "found_via": "Saudi Arabia startup funding news and company directory",
+      "first_seen": "2026-12-16"
     },
     {
       "name": "Tenders and Procurement - infra.gov.sa",
@@ -5312,6 +5328,14 @@
       "type": "job",
       "found_via": "best job boards in Kenya for professionals",
       "first_seen": "2026-10-26"
+    },
+    {
+      "name": "NEAIMS",
+      "domain": "neaims.go.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-16"
     },
     {
       "name": "Home | Opened Career - Find Jobs In Kenya | Job Search ...",
