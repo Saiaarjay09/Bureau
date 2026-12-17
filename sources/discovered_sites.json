@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:35:31.219529+00:00",
+  "updated_at": "2026-12-17T10:03:01.292867+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -274,6 +274,14 @@
       "first_seen": "2026-09-30"
     },
     {
+      "name": "Directory of Australian StartUp & ScaleUp Companies",
+      "domain": "startupscaleup.com.au",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Australian Startup Funding Database, 2016 to 2026 | Story ...",
       "domain": "storyrecruitment.com.au",
       "region": "Australia",
@@ -288,6 +296,14 @@
       "type": "business",
       "found_via": "Australia business tenders and procurement opportunities portal",
       "first_seen": "2026-10-31"
+    },
+    {
+      "name": "Techboard Directory",
+      "domain": "techboard.com.au",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "Browse tender opportunities | TenderHub",
@@ -898,6 +914,14 @@
       "first_seen": "2026-10-04"
     },
     {
+      "name": "Government procurement opportunities in India - Business.gov.uk",
+      "domain": "business.gov.uk",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "7 Tender Portals to Find Government Projects in India 2026",
       "domain": "contravault.com",
       "region": "India",
@@ -1106,12 +1130,28 @@
       "first_seen": "2026-10-03"
     },
     {
+      "name": "Tender247: Government Tenders India 2026 | GeM, CPPP, PSU",
+      "domain": "tender247.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Top 20 Govt Portals for Tender Discovery India 2026 - TenderDekho",
       "domain": "tenderdekho.com",
       "region": "India",
       "type": "business",
       "found_via": "India business tenders and procurement opportunities portal",
       "first_seen": "2026-12-01"
+    },
+    {
+      "name": "Tenderkart - India's Trusted Tender Search Platform",
+      "domain": "tenderkart.in",
+      "region": "India",
+      "type": "business",
+      "found_via": "India business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "India Tender Search \u2014 23 Million+ Tenders, Results & GeM Bids ...",
@@ -2130,6 +2170,14 @@
       "first_seen": "2026-10-01"
     },
     {
+      "name": "Startup News \u2014 \u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0634\u0631\u0643\u0627\u062a \u0627\u0644\u0646\u0627\u0634\u0626\u0629 \u0641\u064a \u0642\u0637\u0631",
+      "domain": "startupnews.qa",
+      "region": "Qatar",
+      "type": "business",
+      "found_via": "Qatar startup funding news and company directory",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Startup Qatar | An Initiative by Invest Qatar",
       "domain": "startupqatar.qa",
       "region": "Qatar",
@@ -2376,6 +2424,14 @@
       "type": "business",
       "found_via": "Saudi Arabia startup funding news and company directory",
       "first_seen": "2026-09-30"
+    },
+    {
+      "name": "MENA Startup Funding Tracker 2026 \u2013 Egypt, Saudi & Gulf Deals ...",
+      "domain": "startupsbank.co",
+      "region": "Saudi Arabia",
+      "type": "business",
+      "found_via": "Saudi Arabia startup funding news and company directory",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "StartupsMENA \u2014 MENA Startup News & Directory",
@@ -2888,6 +2944,14 @@
       "type": "business",
       "found_via": "South Korea business tenders and procurement opportunities portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Korean Startup Grant Websites: Official Directory & Guide",
+      "domain": "launchsesame.com",
+      "region": "South Korea",
+      "type": "business",
+      "found_via": "South Korea startup funding news and company directory",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "South Korea Tenders & Procurement Opportunities | MangoFetch",
@@ -3546,6 +3610,14 @@
       "first_seen": "2026-10-02"
     },
     {
+      "name": "Top 52 Recruiting Companies in Argentina (2026) | ensun",
+      "domain": "ensun.io",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "Argentina recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Argentina \u2013 Finding Employment - Expat Focus",
       "domain": "expatfocus.com",
       "region": "Argentina",
@@ -3608,6 +3680,14 @@
       "type": "job",
       "found_via": "Argentina recruitment website list hiring portal",
       "first_seen": "2026-10-14"
+    },
+    {
+      "name": "Top 5 Job Boards in Argentina - Jobsoid",
+      "domain": "jobsoid.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "best job boards in Argentina for professionals",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "Jobs in Argentina \u2014 Argentina Job Portal | JobSpring",
@@ -4122,6 +4202,14 @@
       "first_seen": "2026-10-10"
     },
     {
+      "name": "Canada's Best Professional Recruiting Firms 2026 List - Forbes",
+      "domain": "forbes.com",
+      "region": "Canada",
+      "type": "job",
+      "found_via": "Canada recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "12 Job Sites In Canada For Foreigners (With In-Demand Jobs)",
       "domain": "in.indeed.com",
       "region": "Canada",
@@ -4610,6 +4698,22 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "8,00,000+ Jobs in India: Apply for December 2026 Hiring | foundit ...",
+      "domain": "foundit.in",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "name": "Find Your Dream Tech Job at hirist.com - India's #1 IT Job Portal",
+      "domain": "hirist.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Best Job Portals in India 2026: Top 12 for Hiring",
       "domain": "hrmssoftwareinindia.com",
       "region": "India",
@@ -4754,6 +4858,14 @@
       "first_seen": "2026-10-22"
     },
     {
+      "name": "Find Jobs in India | Latest Job Vacancies & Hiring",
+      "domain": "shine.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Top 12 Job Portals in India for Recruiters & Job Seekers (2026)",
       "domain": "talentanywhere.ai",
       "region": "India",
@@ -4776,6 +4888,14 @@
       "type": "job",
       "found_via": "India recruitment website list hiring portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "TimesJobs: Jobs Search | Recruitment | Employment | Job Vacancies",
+      "domain": "timesjobs.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "India - Worldometer",
@@ -5240,6 +5360,14 @@
       "type": "job",
       "found_via": "Kenya recruitment website list hiring portal",
       "first_seen": "2026-11-11"
+    },
+    {
+      "name": "Current Jobs in Kenya 2026 - Latest Vacancies in Kenya ...",
+      "domain": "jobwebkenya.com",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "Best Job Sites in Kenya (2026) | Kazicloud",
@@ -6594,6 +6722,14 @@
       "first_seen": "2026-10-10"
     },
     {
+      "name": "Jobs in South Africa, Careers, Vacancies | Joblistsouthafrica.com",
+      "domain": "joblistsouthafrica.com",
+      "region": "South Africa",
+      "type": "job",
+      "found_via": "South Africa recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Top 10 Job Search Websites in South Africa Rated by Success",
       "domain": "jobrato.co.za",
       "region": "South Africa",
@@ -7386,6 +7522,14 @@
       "first_seen": "2026-11-12"
     },
     {
+      "name": "Jobs and Recruitment on Reed.co.uk, the UK's #1 job site",
+      "domain": "reed.co.uk",
+      "region": "United Kingdom",
+      "type": "job",
+      "found_via": "United Kingdom recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
+    },
+    {
       "name": "Find a job | Reed",
       "domain": "reed.com",
       "region": "United Kingdom",
@@ -7400,6 +7544,14 @@
       "type": "job",
       "found_via": "United Kingdom recruitment website list hiring portal",
       "first_seen": "2026-10-17"
+    },
+    {
+      "name": "SimplyHired: Job Search Engine",
+      "domain": "simplyhired.co.uk",
+      "region": "United Kingdom",
+      "type": "job",
+      "found_via": "United Kingdom recruitment website list hiring portal",
+      "first_seen": "2026-12-17"
     },
     {
       "name": "20 Best job sites in the UK [Find your perfect job today]",
