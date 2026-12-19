@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:48:09.853283+00:00",
+  "updated_at": "2026-12-19T09:24:12.902147+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -984,6 +984,14 @@
       "type": "business",
       "found_via": "India business tenders and procurement opportunities portal",
       "first_seen": "2026-09-29"
+    },
+    {
+      "name": "Startup Funding Tracker India: Latest Rounds | EQMint",
+      "domain": "eqmint.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2026-12-19"
     },
     {
       "name": "Government eProcurement System",
@@ -3602,6 +3610,14 @@
       "first_seen": "2026-11-20"
     },
     {
+      "name": "Vietnam government tenders \u2014 80.3k indexed | TenderYeti",
+      "domain": "tenderyeti.com",
+      "region": "Vietnam",
+      "type": "business",
+      "found_via": "Vietnam business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-19"
+    },
+    {
       "name": "Vietnam Government Tenders & RFPs (2026) \u2014 TenderZenith",
       "domain": "tenderzenith.com",
       "region": "Vietnam",
@@ -4568,6 +4584,14 @@
       "type": "job",
       "found_via": "best job boards in Germany for professionals",
       "first_seen": "2026-10-20"
+    },
+    {
+      "name": "Job sites in Germany: 13 job boards for English speakers",
+      "domain": "joblumi.com",
+      "region": "Germany",
+      "type": "job",
+      "found_via": "best job boards in Germany for professionals",
+      "first_seen": "2026-12-19"
     },
     {
       "name": "Best job sites in Germany: 18 platforms for hiring in 2026 - JOIN",
@@ -6642,6 +6666,14 @@
       "first_seen": "2026-09-24"
     },
     {
+      "name": "Best Free Job Posting Sites in Singapore 2026 - readytalent.sg",
+      "domain": "readytalent.sg",
+      "region": "Singapore",
+      "type": "job",
+      "found_via": "Singapore recruitment website list hiring portal",
+      "first_seen": "2026-12-19"
+    },
+    {
       "name": "Singapore job sites: The best job posting sites for employers | Workable",
       "domain": "resources.workable.com",
       "region": "Singapore",
@@ -6768,6 +6800,14 @@
       "type": "job",
       "found_via": "best job boards in South Africa for professionals",
       "first_seen": "2026-10-20"
+    },
+    {
+      "name": "South Africa Jobs - careers24",
+      "domain": "careers24.com",
+      "region": "South Africa",
+      "type": "job",
+      "found_via": "South Africa recruitment website list hiring portal",
+      "first_seen": "2026-12-19"
     },
     {
       "name": "Careers360, find real jobs across South Africa",
