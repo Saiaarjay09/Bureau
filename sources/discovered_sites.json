@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:24:12.902147+00:00",
+  "updated_at": "2026-12-20T09:32:34.879042+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -104,6 +104,14 @@
       "type": "business",
       "found_via": "Argentina business tenders and procurement opportunities portal",
       "first_seen": "2026-12-04"
+    },
+    {
+      "name": "Buscador de licitaciones p\u00fablicas | Radar Tenders",
+      "domain": "radartenders.com",
+      "region": "Argentina",
+      "type": "business",
+      "found_via": "Argentina business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Sell to State \u2014 Argentina Govt Contract Search",
@@ -280,6 +288,14 @@
       "type": "business",
       "found_via": "Australia startup funding news and company directory",
       "first_seen": "2026-10-30"
+    },
+    {
+      "name": "Australian Startup Ecosystem 2026: Startups, VCs & Grants",
+      "domain": "startupanz.com",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Startup Daily - News from the Australian and New Zealand tech ...",
@@ -554,6 +570,14 @@
       "first_seen": "2026-12-16"
     },
     {
+      "name": "Government Tenders, RFPs & Public Bids in Canada \u2014 4,742 Open ...",
+      "domain": "everybid.ca",
+      "region": "Canada",
+      "type": "business",
+      "found_via": "Canada business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-20"
+    },
+    {
       "name": "Canadian Tender Portals: Where Contracts Are Posted (2026)",
       "domain": "grantcompass.ca",
       "region": "Canada",
@@ -616,6 +640,14 @@
       "type": "business",
       "found_via": "Canada startup funding news and company directory",
       "first_seen": "2026-12-13"
+    },
+    {
+      "name": "Top 60 Startups in Canada: Founders, Funding & Valuations",
+      "domain": "startup.talk",
+      "region": "Canada",
+      "type": "business",
+      "found_via": "Canada startup funding news and company directory",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Canada Tech News - Tech Funding News",
@@ -1042,6 +1074,14 @@
       "first_seen": "2026-10-13"
     },
     {
+      "name": "Indian Startup Funding News This Week: Latest Rounds ...",
+      "domain": "incbusiness.in",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2026-12-20"
+    },
+    {
       "name": "eProcurement - Central Public Procurement Portal (G2C ...",
       "domain": "india.gov.in",
       "region": "India",
@@ -1064,6 +1104,14 @@
       "type": "business",
       "found_via": "India business tenders and procurement opportunities portal",
       "first_seen": "2026-12-04"
+    },
+    {
+      "name": "India Venture Review",
+      "domain": "indiaventurereview.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Tenders - Invest India",
@@ -2064,6 +2112,14 @@
       "type": "business",
       "found_via": "Nigeria business tenders and procurement opportunities portal",
       "first_seen": "2026-11-02"
+    },
+    {
+      "name": "Tereka TenderIntel | Nigerian public tenders and award records",
+      "domain": "tender.tereka.ng",
+      "region": "Nigeria",
+      "type": "business",
+      "found_via": "Nigeria business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Tenders Alpha | Tender & Procurement Platform Nigeria",
@@ -3330,6 +3386,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "GovProcure | UK government tenders matched to your business",
+      "domain": "govprocure.co.uk",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-20"
+    },
+    {
       "name": "Win UK Contracts from the United States | Hudson Bid Writers",
       "domain": "hudson-bidwriters.com",
       "region": "United Kingdom",
@@ -4344,6 +4408,14 @@
       "type": "job",
       "found_via": "Canada recruitment website list hiring portal",
       "first_seen": "2026-11-30"
+    },
+    {
+      "name": "Recruitment Canada | Recruitment Agency for Canada & the U.S.",
+      "domain": "recruitmentcanada.ca",
+      "region": "Canada",
+      "type": "job",
+      "found_via": "Canada recruitment website list hiring portal",
+      "first_seen": "2026-12-20"
     },
     {
       "name": "Remote Jobs in Canada: Best Job Boards (2026)",
