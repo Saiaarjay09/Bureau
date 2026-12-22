@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:32:34.879042+00:00",
+  "updated_at": "2026-12-22T10:26:42.139451+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -248,6 +248,14 @@
       "type": "business",
       "found_via": "Australia business tenders and procurement opportunities portal",
       "first_seen": "2026-09-29"
+    },
+    {
+      "name": "Tracking Australia's startup ecosystem in 2026 | Department ...",
+      "domain": "industry.gov.au",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-22"
     },
     {
       "name": "Tenders | Department of Infrastructure, Transport, Regional ...",
@@ -1120,6 +1128,14 @@
       "type": "business",
       "found_via": "India business tenders and procurement opportunities portal",
       "first_seen": "2026-11-18"
+    },
+    {
+      "name": "Lapaas Voice: Indian Business, Startup & Funding News",
+      "domain": "lapaasvoice.com",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2026-12-22"
     },
     {
       "name": "35+ Recently Funded Startups in India (2026) - LeadMagic",
@@ -2018,6 +2034,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Nigeria reclaims Africa\u2019s startup funding lead as investments ...",
+      "domain": "nairametrics.com",
+      "region": "Nigeria",
+      "type": "business",
+      "found_via": "Nigeria startup funding news and company directory",
+      "first_seen": "2026-12-22"
+    },
+    {
       "name": "Nigerian Tenders",
       "domain": "nigeriantenders.com",
       "region": "Nigeria",
@@ -2096,6 +2120,14 @@
       "type": "business",
       "found_via": "Nigeria business tenders and procurement opportunities portal",
       "first_seen": "2026-12-08"
+    },
+    {
+      "name": "Startup Nigeria",
+      "domain": "startup.gov.ng",
+      "region": "Nigeria",
+      "type": "business",
+      "found_via": "Nigeria startup funding news and company directory",
+      "first_seen": "2026-12-22"
     },
     {
       "name": "90 Nigeria Startups (2026) \u2013 Tech Companies Database",
@@ -4938,6 +4970,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Best job boards in India (52) \u2013 JobCurate",
+      "domain": "jobcurate.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "best job boards in India for professionals",
+      "first_seen": "2026-12-22"
+    },
+    {
       "name": "All official government job portals in India \u2014 verified ...",
       "domain": "jobjora.com",
       "region": "India",
@@ -5682,6 +5722,14 @@
       "first_seen": "2026-11-23"
     },
     {
+      "name": "RecruitFinds",
+      "domain": "recruitfinds.co.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-22"
+    },
+    {
       "name": "Kenya Jobs | ReliefWeb",
       "domain": "reliefweb.int",
       "region": "Kenya",
@@ -6410,6 +6458,14 @@
       "first_seen": "2026-09-29"
     },
     {
+      "name": "100+ Jobs in qatar | Qatar Jobs | Latest Job Opportunities in ...",
+      "domain": "tenrol.com",
+      "region": "Qatar",
+      "type": "job",
+      "found_via": "Qatar recruitment website list hiring portal",
+      "first_seen": "2026-12-22"
+    },
+    {
       "name": "Job Boards in Qatar (2026) \u2014 Verified List for Job Seekers ...",
       "domain": "tools.thedailytalent.com",
       "region": "Qatar",
@@ -6808,6 +6864,14 @@
       "type": "job",
       "found_via": "Singapore recruitment website list hiring portal",
       "first_seen": "2026-10-02"
+    },
+    {
+      "name": "SingaporeFindJobs \u2014 Compare Job Portals in Singapore",
+      "domain": "singaporefindjobs.com",
+      "region": "Singapore",
+      "type": "job",
+      "found_via": "Singapore recruitment website list hiring portal",
+      "first_seen": "2026-12-22"
     },
     {
       "name": "Job Boards in Singapore: LinkedIn, MyCareersFuture, and Expat ...",
@@ -7330,6 +7394,14 @@
       "first_seen": "2026-09-24"
     },
     {
+      "name": "Best Job Websites in UAE 2026: Where to Apply for Dubai Jobs",
+      "domain": "exploredubailife.com",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "best job boards in United Arab Emirates for professionals",
+      "first_seen": "2026-12-22"
+    },
+    {
       "name": "GCCRecruitments | Guide to Finding Jobs in Dubai & Middle East",
       "domain": "gccrecruitments.com",
       "region": "United Arab Emirates",
@@ -7472,6 +7544,14 @@
       "type": "job",
       "found_via": "best job boards in United Arab Emirates for professionals",
       "first_seen": "2026-10-10"
+    },
+    {
+      "name": "Recruitment & Outsourcing Solutions UAE | Job Search Agency",
+      "domain": "manpower.co.ae",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-22"
     },
     {
       "name": "BEST Definition & Meaning - Merriam-Webster",
