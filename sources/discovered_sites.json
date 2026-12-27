@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:16:12.037113+00:00",
+  "updated_at": "2026-12-27T10:37:54.514600+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -2330,6 +2330,14 @@
       "first_seen": "2026-10-02"
     },
     {
+      "name": "Qatari Startups - Qatar Startup Hub, Directory, Jobs and Events",
+      "domain": "qataristartups.com",
+      "region": "Qatar",
+      "type": "business",
+      "found_via": "Qatar startup funding news and company directory",
+      "first_seen": "2026-12-27"
+    },
+    {
       "name": "Qatar Tenders | RFP, Bids, eProcurement | Qatar Government Tenders 2026",
       "domain": "qatarrfp.com",
       "region": "Qatar",
@@ -3642,6 +3650,14 @@
       "first_seen": "2026-10-07"
     },
     {
+      "name": "Public Sector Tenders UK: Live Contract Opportunities",
+      "domain": "tendershub.co.uk",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-27"
+    },
+    {
       "name": "Find UK Tenders First. Win More Public Contracts | TenderSignal",
       "domain": "tendersignal.co.uk",
       "region": "United Kingdom",
@@ -3856,6 +3872,14 @@
       "type": "business",
       "found_via": "Vietnam startup funding news and company directory",
       "first_seen": "2026-10-22"
+    },
+    {
+      "name": "Jobs in Argentina - 6,213 Openings | ABL Jobs",
+      "domain": "abljobs.com",
+      "region": "Argentina",
+      "type": "job",
+      "found_via": "Argentina recruitment website list hiring portal",
+      "first_seen": "2026-12-27"
     },
     {
       "name": "103,472+ Argentina Jobs \u2014 Hire & Get Hired | Argentina Jobs ...",
@@ -4664,6 +4688,14 @@
       "type": "job",
       "found_via": "best job boards in Egypt for professionals",
       "first_seen": "2026-10-17"
+    },
+    {
+      "name": "Hiring & Tech Collaboration Platform | Jadarat - Jobs & Careers",
+      "domain": "jadarat.co",
+      "region": "Egypt",
+      "type": "job",
+      "found_via": "Egypt recruitment website list hiring portal",
+      "first_seen": "2026-12-27"
     },
     {
       "name": "Job Websites in Egypt - jobs-egypt.com",
@@ -5626,6 +5658,14 @@
       "first_seen": "2026-10-22"
     },
     {
+      "name": "Jobs in Kenya \u2013 Latest Vacancies | WhatJobs",
+      "domain": "en-ke.whatjobs.com",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2026-12-27"
+    },
+    {
       "name": "26 Interesting Facts About Kenya - The Facts Institute",
       "domain": "factsinstitute.com",
       "region": "Kenya",
@@ -5976,6 +6016,14 @@
       "type": "job",
       "found_via": "Mexico recruitment website list hiring portal",
       "first_seen": "2026-11-21"
+    },
+    {
+      "name": "Job Boards Mexico: Where Employers Should Post in 2026",
+      "domain": "latojobs.com",
+      "region": "Mexico",
+      "type": "job",
+      "found_via": "best job boards in Mexico for professionals",
+      "first_seen": "2026-12-27"
     },
     {
       "name": "Las mejores plataformas para buscar trabajo en M\u00e9xico",
@@ -7554,6 +7602,14 @@
       "first_seen": "2026-12-22"
     },
     {
+      "name": "Jobs \u2013 The Federal Authority for Government Human Resources ...",
+      "domain": "fahr.gov.ae",
+      "region": "United Arab Emirates",
+      "type": "job",
+      "found_via": "United Arab Emirates recruitment website list hiring portal",
+      "first_seen": "2026-12-27"
+    },
+    {
       "name": "GCCRecruitments | Guide to Finding Jobs in Dubai & Middle East",
       "domain": "gccrecruitments.com",
       "region": "United Arab Emirates",
@@ -8018,6 +8074,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Best UK job site of 2026 - TechRadar",
+      "domain": "techradar.com",
+      "region": "United Kingdom",
+      "type": "job",
+      "found_via": "best job boards in United Kingdom for professionals",
+      "first_seen": "2026-12-27"
+    },
+    {
       "name": "Jobs in United Kingdom - 325.000+ current vacancies - Jooble",
       "domain": "uk.jooble.org",
       "region": "United Kingdom",
@@ -8072,6 +8136,14 @@
       "type": "job",
       "found_via": "Vietnam recruitment website list hiring portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Job Portal: Post Jobs Free to Start | Headhunt Vietnam",
+      "domain": "headhuntvietnam.com",
+      "region": "Vietnam",
+      "type": "job",
+      "found_via": "Vietnam recruitment website list hiring portal",
+      "first_seen": "2026-12-27"
     },
     {
       "name": "Jobs In Vietnam",
