@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:37:54.514600+00:00",
+  "updated_at": "2026-12-28T11:45:35.431312+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -1954,6 +1954,14 @@
       "first_seen": "2026-11-08"
     },
     {
+      "name": "Mexico City Contract and Procurement Opportunities",
+      "domain": "mx.usembassy.gov",
+      "region": "Mexico",
+      "type": "business",
+      "found_via": "Mexico business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-28"
+    },
+    {
       "name": "Venture Capital Program - New Mexico Finance Authority",
       "domain": "nmfinance.com",
       "region": "Mexico",
@@ -2304,6 +2312,14 @@
       "type": "business",
       "found_via": "Qatar startup funding news and company directory",
       "first_seen": "2026-10-01"
+    },
+    {
+      "name": "Startup in Qatar 2026: Launch, Fund and Register",
+      "domain": "meembusiness.com",
+      "region": "Qatar",
+      "type": "business",
+      "found_via": "Qatar startup funding news and company directory",
+      "first_seen": "2026-12-28"
     },
     {
       "name": "Home - Monaqasat | The Unified Website of State Procurement",
@@ -2848,6 +2864,14 @@
       "type": "business",
       "found_via": "Singapore startup funding news and company directory",
       "first_seen": "2026-09-24"
+    },
+    {
+      "name": "GeBIZ Login, Bidding and Who Wins Government IT Tenders",
+      "domain": "techdirectory.sg",
+      "region": "Singapore",
+      "type": "business",
+      "found_via": "Singapore business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-28"
     },
     {
       "name": "Search | Singapore Quotations and business opportunities - TenderBoard",
@@ -5282,6 +5306,14 @@
       "first_seen": "2026-12-17"
     },
     {
+      "name": "Job Portal in India | Best Online Job Search Websites - Unstop",
+      "domain": "unstop.com",
+      "region": "India",
+      "type": "job",
+      "found_via": "India recruitment website list hiring portal",
+      "first_seen": "2026-12-28"
+    },
+    {
       "name": "India - Worldometer",
       "domain": "worldometers.info",
       "region": "India",
@@ -7010,6 +7042,14 @@
       "first_seen": "2026-09-28"
     },
     {
+      "name": "Best Job Portals Singapore 2026: Where to Find Quality Jobs",
+      "domain": "salarypeak.com",
+      "region": "Singapore",
+      "type": "job",
+      "found_via": "best job boards in Singapore for professionals",
+      "first_seen": "2026-12-28"
+    },
+    {
       "name": "SEEK Employer Singapore: #1 for Hiring & Recruitment",
       "domain": "sg.employer.seek.com",
       "region": "Singapore",
@@ -8112,6 +8152,14 @@
       "type": "job",
       "found_via": "best job boards in United Kingdom for professionals",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Best UK Job Boards for Employers (2026): Costs Compared",
+      "domain": "workvine.co.uk",
+      "region": "United Kingdom",
+      "type": "job",
+      "found_via": "best job boards in United Kingdom for professionals",
+      "first_seen": "2026-12-28"
     },
     {
       "name": "CareerLink Vietnam - Jobs & Job search, find jobs in Vietnam ...11 Best Job Boards in Vietnam To Find the Perfect Candid",
