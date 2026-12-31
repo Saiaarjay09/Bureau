@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:56:16.592397+00:00",
+  "updated_at": "2026-12-31T11:11:49.165197+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -146,6 +146,14 @@
       "first_seen": "2026-10-10"
     },
     {
+      "name": "AusContract \u2013 Australian government tenders in one place",
+      "domain": "auscontract.com",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-31"
+    },
+    {
       "name": "Helping your business win big. - Australian Tenders",
       "domain": "australiantenders.com.au",
       "region": "Australia",
@@ -290,6 +298,14 @@
       "first_seen": "2026-12-09"
     },
     {
+      "name": "Government tenders and contracts in Australia",
+      "domain": "oztendertracker.com",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia business tenders and procurement opportunities portal",
+      "first_seen": "2026-12-31"
+    },
+    {
       "name": "Procurement Australia: Smarter procurement. Better value.",
       "domain": "paltd.com.au",
       "region": "Australia",
@@ -352,6 +368,14 @@
       "type": "business",
       "found_via": "Australia startup funding news and company directory",
       "first_seen": "2026-12-17"
+    },
+    {
+      "name": "Startups in Australia: Funding and Investors",
+      "domain": "techsidedaily.com",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia startup funding news and company directory",
+      "first_seen": "2026-12-31"
     },
     {
       "name": "Browse tender opportunities | TenderHub",
@@ -4370,6 +4394,14 @@
       "first_seen": "2026-11-14"
     },
     {
+      "name": "Job boards in Brazil: APIs, partner programs and sources ...",
+      "domain": "jobboardlist.com",
+      "region": "Brazil",
+      "type": "job",
+      "found_via": "best job boards in Brazil for professionals",
+      "first_seen": "2026-12-31"
+    },
+    {
       "name": "Job Sites in Brazil - jobRank",
       "domain": "jobrank.org",
       "region": "Brazil",
@@ -4882,6 +4914,14 @@
       "first_seen": "2026-11-12"
     },
     {
+      "name": "Job sites in Germany: The best portals in 2026 - Connexion-Emploi",
+      "domain": "info.connexion-emploi.com",
+      "region": "Germany",
+      "type": "job",
+      "found_via": "best job boards in Germany for professionals",
+      "first_seen": "2026-12-31"
+    },
+    {
       "name": "Best Job Sites in Germany (English Roles Included)",
       "domain": "job200.com",
       "region": "Germany",
@@ -5248,6 +5288,14 @@
       "type": "job",
       "found_via": "best job boards in India for professionals",
       "first_seen": "2026-10-07"
+    },
+    {
+      "name": "15 Best Job Portals in India (2027) - myjobb.ai",
+      "domain": "myjobb.ai",
+      "region": "India",
+      "type": "job",
+      "found_via": "best job boards in India for professionals",
+      "first_seen": "2026-12-31"
     },
     {
       "name": "Top Job Portals in India for Recruiters and Employers (2026)",
@@ -7280,6 +7328,14 @@
       "type": "job",
       "found_via": "South Africa recruitment website list hiring portal",
       "first_seen": "2026-12-13"
+    },
+    {
+      "name": "The best job sites in South Africa (2026 guide): Honde",
+      "domain": "honde.co.za",
+      "region": "South Africa",
+      "type": "job",
+      "found_via": "best job boards in South Africa for professionals",
+      "first_seen": "2026-12-31"
     },
     {
       "name": "South African Recruitment & Job Portal Directory | iEvo",
