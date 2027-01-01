@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:11:49.165197+00:00",
+  "updated_at": "2027-01-01T11:23:11.160665+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -312,6 +312,14 @@
       "type": "business",
       "found_via": "Australia business tenders and procurement opportunities portal",
       "first_seen": "2026-11-28"
+    },
+    {
+      "name": "Welcome to Procurement Australia E-Tendering",
+      "domain": "portal.tenderlink.com",
+      "region": "Australia",
+      "type": "business",
+      "found_via": "Australia business tenders and procurement opportunities portal",
+      "first_seen": "2027-01-01"
     },
     {
       "name": "Startups - SmartCompany",
@@ -3586,6 +3594,14 @@
       "first_seen": "2026-11-16"
     },
     {
+      "name": "UK Startup Funding News, Verified Daily \u00b7 SeedPilot",
+      "domain": "getseedpilot.com",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom startup funding news and company directory",
+      "first_seen": "2027-01-01"
+    },
+    {
       "name": "UK Startup Funding News - globalstartupsinsights.com",
       "domain": "globalstartupsinsights.com",
       "region": "United Kingdom",
@@ -4136,6 +4152,14 @@
       "type": "job",
       "found_via": "Australia recruitment website list hiring portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Jobs in Australia \u2013 Best Job Opportunities & Job Search Portal",
+      "domain": "au.jobsrack.com",
+      "region": "Australia",
+      "type": "job",
+      "found_via": "Australia recruitment website list hiring portal",
+      "first_seen": "2027-01-01"
     },
     {
       "name": "Best job sites in Australia for 2025 - Jora22 Best Job Sites in Australia in 2026 - GrabJobs40+ Best Job Sites In Austra",
@@ -6832,6 +6856,14 @@
       "type": "job",
       "found_via": "Saudi Arabia recruitment website list hiring portal",
       "first_seen": "2026-10-14"
+    },
+    {
+      "name": "How to Find a Job in Saudi Arabia: Salaries & Best Job Sites 2026",
+      "domain": "howtosaudiarabia.com",
+      "region": "Saudi Arabia",
+      "type": "job",
+      "found_via": "best job boards in Saudi Arabia for professionals",
+      "first_seen": "2027-01-01"
     },
     {
       "name": "Best Job Portals for Saudi Arabia & Gulf 2026 \u2013 Ranked and ...",
