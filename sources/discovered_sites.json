@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:23:11.160665+00:00",
+  "updated_at": "2027-01-02T10:39:48.411970+00:00",
   "sites": [
     {
       "name": "Comprar | Argentina.gob.ar",
@@ -562,6 +562,14 @@
       "first_seen": "2026-10-14"
     },
     {
+      "name": "Brazilian public tenders \u2014 search government bids | Busca ...",
+      "domain": "todaslicitacoes.com.br",
+      "region": "Brazil",
+      "type": "business",
+      "found_via": "Brazil business tenders and procurement opportunities portal",
+      "first_seen": "2027-01-02"
+    },
+    {
       "name": "Canada Startup Funding This Week: Canada Is Back \u2014 $400B+ VC ...",
       "domain": "beststartup.ca",
       "region": "Canada",
@@ -1002,6 +1010,14 @@
       "first_seen": "2026-11-11"
     },
     {
+      "name": "German startup funding tracker (DACH) \u2013 I4U News",
+      "domain": "i4unews.com",
+      "region": "Germany",
+      "type": "business",
+      "found_via": "Germany startup funding news and company directory",
+      "first_seen": "2027-01-02"
+    },
+    {
       "name": "Startup funding in Germany, 2026 - sesamers.com",
       "domain": "sesamers.com",
       "region": "Germany",
@@ -1040,6 +1056,14 @@
       "type": "business",
       "found_via": "India startup funding news and company directory",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "Indian Startup Funding Tracker 2026: Every Round | bharat.digital",
+      "domain": "bharat.digital",
+      "region": "India",
+      "type": "business",
+      "found_via": "India startup funding news and company directory",
+      "first_seen": "2027-01-02"
     },
     {
       "name": "India Startup Funding Intelligence | BharatHunt",
@@ -2938,6 +2962,14 @@
       "first_seen": "2026-09-24"
     },
     {
+      "name": "How do I find Singapore government tenders, now that GeBIZ ...",
+      "domain": "tracktender.com",
+      "region": "Singapore",
+      "type": "business",
+      "found_via": "Singapore business tenders and procurement opportunities portal",
+      "first_seen": "2027-01-02"
+    },
+    {
       "name": "GeBIZ | Singapore Government Developer Portal",
       "domain": "v2.developer.tech.gov.sg",
       "region": "Singapore",
@@ -3616,6 +3648,14 @@
       "type": "business",
       "found_via": "United Kingdom business tenders and procurement opportunities portal",
       "first_seen": "2026-09-28"
+    },
+    {
+      "name": "GovMarket | The intelligence platform for government procurement",
+      "domain": "govmarket.uk",
+      "region": "United Kingdom",
+      "type": "business",
+      "found_via": "United Kingdom business tenders and procurement opportunities portal",
+      "first_seen": "2027-01-02"
     },
     {
       "name": "GovProcure | UK government tenders matched to your business",
@@ -5976,6 +6016,14 @@
       "type": "job",
       "found_via": "Kenya recruitment website list hiring portal",
       "first_seen": "2026-11-02"
+    },
+    {
+      "name": "Vacancies | Kenya Ports Authority",
+      "domain": "kpa.co.ke",
+      "region": "Kenya",
+      "type": "job",
+      "found_via": "Kenya recruitment website list hiring portal",
+      "first_seen": "2027-01-02"
     },
     {
       "name": "Jobs in Kenya 2026 - Latest Job Vacancies in Kenya | MyJobMag",
